@@ -1,55 +1,28 @@
-<h1 align="left">Hey👋 What's Up ?</h1>
-                  
-<p align="left">My name's <b>Amirreza Shaerpour</b>, I'm from Iran , Gilan</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amirreza0sh"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=amirreza0sh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=amirreza0sh&mode=dark&v=2026-11-11" width="100%" alt="Amirreza Shaerpour's repositories as a metro map, one line per language" />
+</picture></a>
 
-<h2 align="left">About me</h2>    
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=amirreza0sh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=amirreza0sh&mode=dark&v=2026-11-11" width="100%" alt="About Amirreza Shaerpour: Software Engineer" />
+</picture>
 
-- I'm a Software Engineer specializing in Python Backend Development, with a strong passion for DevOps and infrastructure automation.
-My primary focus is on Linux server administration, Docker, Git, deployment workflows, and building reliable, scalable backend systems. I also work with MySQL, Redis, and server management tools like cPanel.
-I'm continuously learning and exploring DevOps practices, automation, and infrastructure management to improve application reliability and streamline development and deployment processes.
-I enjoy solving technical challenges, building efficient systems, and turning ideas into practical, production-ready solutions.
+<a href="https://github.com/amirreza0sh/Data-structures-in-Python"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=0&r=Data-structures-in-Python&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=0&r=Data-structures-in-Python&mode=dark&v=2026-11-11" width="49%" alt="Data-structures-in-Python: Python Repository This repository contains Python code for learning, practice, and building practical applications. It follows a clean, modular structure with PEP8 standards, focusing on readability, maintainability, and scalability. Suitable as a learning resource, project base, or portfolio sample. Uses Python 3.x." /></picture></a> <a href="https://github.com/amirreza0sh/Go-Tutorial-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=1&r=Go-Tutorial-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=1&r=Go-Tutorial-&mode=dark&v=2026-11-11" width="49%" alt="Go-Tutorial-: In this repository, Go (Golang) code samples are provided from beginner to advanced levels, so you can use them as a learning resource." /></picture></a>
+<a href="https://github.com/amirreza0sh/claude-plugins-official"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=2&r=claude-plugins-official&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=2&r=claude-plugins-official&mode=dark&v=2026-11-11" width="49%" alt="claude-plugins-official: Official, Anthropic-managed directory of high quality Claude Code Plugins." /></picture></a> <a href="https://github.com/amirreza0sh/claude-code"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=3&r=claude-code&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=3&r=claude-code&mode=dark&v=2026-11-11" width="49%" alt="claude-code: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands." /></picture></a>
 
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=amirreza0sh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=amirreza0sh&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Go, Python, CSS, C#, TypeScript" />
+</picture>
 
-<h2 align="left">My Skills...</h2>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=amirreza0sh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=amirreza0sh&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-#### Languages & Frameworks
+<a href="https://github.com/amirreza0sh">GitHub</a> · <a href="https://amirshaerpour.ir/">Website</a>
 
-[![My Skills](https://skillicons.dev/icons?i=py,go,wordpress)]()
-<!-- <img src="https://gin-gonic.com/_astro/gin.D6H2T_2v_ZD2G7l.webp" height="40" alt="Gin logo" style="padding:5px; background:#7daff5b0; border-radius:12px" /> -->
-
-#### Databases
-[![My Skills](https://skillicons.dev/icons?i=mysql,redis)]()
-
-#### DevOps
- <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,docker,vim" />
-  </a>
-</p>
-
-<!-- <div>#### Testing</div> 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" style="padding:5px; background:#ddd; border-radius:12px" alt="Jest logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mocha/mocha-plain.svg" height="40" style="padding:5px; background:#ddd; border-radius:12px" alt="Mocha logo" />
-  <img src="https://github.com/jalbertsr/logo-badge-images/blob/master/img/rsz_chai.png?raw=true" height="40" style="padding:5px; background:#ddd; border-radius:12px" alt="Chai logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/puppeteer/puppeteer-plain.svg" height="40" style="padding:5px; background:#ddd; border-radius:12px" alt="Puppeteer logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jasmine/jasmine-original.svg" height="40" style="padding:5px; background:#ddd; border-radius:12px" alt="Jasmine logo" />
-</div>  -->
-
----
-
-
-<!-- Connect -->
-### 🤝 Connect with Me
-<p align="left">
-<a href="mailto:amirshaerpour.ir@gmail.com"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="email" height="40" /></a>
-<a href="https://www.linkedin.com/in/amirreza-shaerpour/" target="blank"><img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="40" /></a>
-<a href="https://www.instagram.com/amir.shaerpour/"><img align="center" src="https://skillicons.dev/icons?i=instagram" alt="email" height="40" /></a>
-<a href="https://x.com/AmirShaerpour"><img align="center" src="https://skillicons.dev/icons?i=twitter" alt="email" height="40" /></a>
-</p>
-
-
-
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amirreza0sh">GitSkins</a></sub>
