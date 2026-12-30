@@ -13,7 +13,7 @@ I'm a **Software Engineer** specializing in **Python backend development**, with
 
 - 🐧 Focused on Linux, Docker, Git and deployment workflows
 - ⚙️ Building reliable, scalable backend systems
-- 🌱 Continuously learning DevOps practices and automation
+- 🌱 Continuously learning CEH practices and automation
 - 🎯 Turning ideas into practical, production-ready solutions
 
 ## My skills
