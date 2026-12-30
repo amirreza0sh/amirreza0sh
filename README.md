@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./metro-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./metro-light(1).svg" />
   <img src="./metro-dark.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map" />
 </picture>
 
