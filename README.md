@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./metro-light.svg" />
-  <img src="./metro-dark.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map" />
+  <source media="(prefers-color-scheme: light)" srcset="./Avatar-light.svg" />
+  <img src="./Avatar-dark.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map" />
 </picture>
 
 ## Hey 👋 What's up?
