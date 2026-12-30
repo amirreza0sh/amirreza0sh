@@ -1,4 +1,7 @@
-<img src="./metro-map.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map: Python, Go, WordPress, DevOps, databases and tools" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./metro-light.svg" />
+  <img src="./metro-dark.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map" />
+</picture>
 
 ## Hey 👋 What's up?
 
@@ -8,38 +11,30 @@ My name is **Amirreza Shaerpour**, and I'm from Gilan, Iran.
 
 I'm a **Software Engineer** specializing in **Python backend development**, with a strong passion for **DevOps** and infrastructure automation.
 
-- 🐧 Focused on Linux server administration, Docker, Git and deployment workflows
+- 🐧 Focused on Linux, Docker, Git and deployment workflows
 - ⚙️ Building reliable, scalable backend systems
-- 🗄️ Working with MySQL, Redis and server management tools like cPanel
-- 🌱 Continuously learning DevOps practices, automation and infrastructure management
+- 🌱 Continuously learning DevOps practices and automation
 - 🎯 Turning ideas into practical, production-ready solutions
 
 ## My skills
 
-**Languages & Frameworks**
+**Languages & CMS**
 
 <img src="https://skillicons.dev/icons?i=python,go,wordpress" alt="Python, Go, WordPress" />
 
-**Databases**
+**Database**
 
-<img src="https://skillicons.dev/icons?i=mysql,redis" alt="MySQL, Redis" />
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
 
-**DevOps**
+**DevOps & Tools**
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,git,docker,vim" alt="Linux, Ubuntu, Git, Docker, Vim" />
+<img src="https://skillicons.dev/icons?i=linux,docker,git,gitlab,vim" alt="Linux, Docker, Git, GitLab, Vim" />
 
 ## Featured projects
 
-<a href="https://github.com/amirreza0sh/Data-structures-in-Python"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=0&r=Data-structures-in-Python&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=0&r=Data-structures-in-Python&mode=dark&v=2026-11-11" width="49%" alt="Data structures in Python" /></picture></a> <a href="https://github.com/amirreza0sh/Go-Tutorial-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=1&r=Go-Tutorial-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=amirreza0sh&i=1&r=Go-Tutorial-&mode=dark&v=2026-11-11" width="49%" alt="Go Tutorial" /></picture></a>
-
-🛒 [Sorena-template](https://github.com/amirreza0sh/Sorena-template): a Persian (RTL) online store front-end built with HTML and Tailwind.
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=amirreza0sh&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=amirreza0sh&mode=dark&v=2026-11-11" width="100%" alt="Contributions over the last 26 weeks" />
-</picture>
+- [Data-structures-in-Python](https://github.com/amirreza0sh/Data-structures-in-Python): Python code for learning and practice.
+- [Go-Tutorial-](https://github.com/amirreza0sh/Go-Tutorial-): Go samples from beginner to advanced.
+- [Sorena-template](https://github.com/amirreza0sh/Sorena-template): a Persian (RTL) online store front-end with HTML and Tailwind.
 
 ## 🤝 Connect with me
 
