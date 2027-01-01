@@ -3,7 +3,7 @@
   <img src="./Avatar-dark.svg" width="100%" alt="Amirreza Shaerpour's skills as a metro map" />
 </picture>
 
-## Hey 👋 What's up?!!!!!!!!!!!
+## Hey 👋 What's up?!!!!!!!!!!!!
 
 My name is **Amirreza Shaerpour**, and I'm from Gilan, Iran.
 
